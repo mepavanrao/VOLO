@@ -3,7 +3,7 @@ import { AuthProvider } from '@/context/AuthContext'
 import './globals.css'
 
 export const metadata = {
-  title: 'Volo',
+  title: 'VOLO',
   description: 'Connect with travelers around the world',
 }
 

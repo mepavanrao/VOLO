@@ -99,7 +99,7 @@ export default function Dashboard() {
               background: 'linear-gradient(135deg, #20b2aa, #2f81f7, #8b5cf6)',
               WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
             }}>
-              🌍 Volo
+              🌍 VOLO
             </span>
             <button onClick={() => setSidebarOpen(false)} style={{
               background: 'var(--surface-2)', border: '1px solid var(--border)',
@@ -190,7 +190,7 @@ export default function Dashboard() {
               background: 'linear-gradient(135deg, #20b2aa 0%, #2f81f7 50%, #8b5cf6 100%)',
               WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
               filter: 'drop-shadow(0 0 8px rgba(47,129,247,0.4))',
-            }}>🌍 Volo</h1>
+            }}>🌍 VOLO</h1>
           </div>
           <div className="flex items-center gap-4">
             <span className="text-sm hidden md:block" style={{ color: 'var(--text-secondary)' }}>

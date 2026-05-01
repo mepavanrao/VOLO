@@ -96,7 +96,7 @@ export default function UserHistoryPage({ params }) {
           backdropFilter: 'blur(12px)',
         }}>
           <h1 onClick={() => router.push('/dashboard')} className="text-xl font-bold cursor-pointer" style={{ color: 'var(--text-primary)' }}>
-            🌍 Volo
+            🌍 VOLO
           </h1>
           <button onClick={() => router.back()} style={{
             background: 'rgba(33,38,45,0.8)', border: '1px solid var(--border)',

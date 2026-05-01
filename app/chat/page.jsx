@@ -155,7 +155,7 @@ export default function ChatPage() {
           WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
           filter: 'drop-shadow(0 0 8px rgba(47,129,247,0.3))',
         }}>
-          🌍 Volo
+          🌍 VOLO
         </h1>
         <button onClick={() => router.push('/dashboard')} style={{
           background: 'rgba(47,129,247,0.1)', border: '1px solid rgba(47,129,247,0.3)',

@@ -158,7 +158,7 @@ export default function DiscoverPage() {
             className="text-xl font-bold cursor-pointer tracking-tight"
             style={{ color: 'var(--text-primary)' }}
           >
-            🌍 Volo
+            🌍 VOLO
           </h1>
           {selectedCountry ? (
             <button

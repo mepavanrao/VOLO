@@ -134,7 +134,7 @@ export default function BlogsPage() {
           backdropFilter: 'blur(12px)', WebkitBackdropFilter: 'blur(12px)',
         }}>
           <h1 onClick={() => router.push('/dashboard')} className="text-xl font-bold cursor-pointer tracking-tight" style={{ color: 'var(--text-primary)' }}>
-            🌍 Volo
+            🌍 VOLO
           </h1>
           <button onClick={() => router.push('/dashboard')} style={{
             background: 'rgba(33,38,45,0.8)', border: '1px solid var(--border)',

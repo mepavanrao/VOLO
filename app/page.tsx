@@ -40,7 +40,7 @@ export default function Home() {
           className="text-4xl font-bold tracking-tight mb-2"
           style={{ color: 'var(--text-primary)' }}
         >
-          Volo
+          VOLO
         </h1>
 
         {/* Tagline */}

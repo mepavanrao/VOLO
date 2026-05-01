@@ -155,7 +155,7 @@ export default function CreateBlogPage() {
           className="text-xl font-bold cursor-pointer tracking-tight"
           style={{ color: 'var(--text-primary)' }}
         >
-          🌍 Volo
+          🌍 VOLO
         </h1>
         <button
           onClick={() => router.push('/blogs')}
